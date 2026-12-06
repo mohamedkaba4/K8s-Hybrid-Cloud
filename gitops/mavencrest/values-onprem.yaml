@@ -1,0 +1,7 @@
+storefront:
+  ingress:
+    host: k8.mavencrest.shop
+
+  autoscaling:
+    minReplicas: 1
+    maxReplicas: 2
