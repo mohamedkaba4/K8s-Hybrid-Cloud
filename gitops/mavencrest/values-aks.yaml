@@ -1,7 +1,20 @@
 storefront:
+  service:
+    type: ClusterIP
+
   ingress:
-    host: aks.mavencrest.shop
+    enabled: false
 
   autoscaling:
     minReplicas: 2
     maxReplicas: 4
+
+ingress:
+  enabled: true
+  className: traefik
+  storefrontHost: aks.mavencrest.shop
+  adminHost: admin-aks.mavencrest.shop
+
+  hybrid:
+    enabled: true
+    host: aks.arc.mavencrest.site
