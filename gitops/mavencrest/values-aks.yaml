@@ -18,3 +18,4 @@ ingress:
   hybrid:
     enabled: true
     host: aks.arc.mavencrest.site
+clusterName: aks

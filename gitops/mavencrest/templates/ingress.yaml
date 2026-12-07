@@ -4,6 +4,8 @@ kind: Ingress
 metadata:
   name: storefront
   namespace: mavencrest
+  annotations:
+    traefik.ingress.kubernetes.io/router.middlewares: mavencrest-served-by@kubernetescrd
 spec:
   ingressClassName: {{ .Values.storefront.ingress.className }}
   rules:
